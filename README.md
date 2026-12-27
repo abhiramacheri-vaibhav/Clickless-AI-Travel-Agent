@@ -12,10 +12,10 @@ An end-to-end AI travel planning agent that converts a single natural-language u
 
 | Member | Contribution |
 |---|---|
-| Varshini Akula | UI/UX, Auth, Supabase integration, budget-aware provider, deployment |
+| Vaibhav Abhiramacheri | LLM-based intent extraction (Groq NLU) |
 | Pradeep Reddy Venuthurla | Live data providers, Wikivoyage scraping, hotel + activity cache seeding, Groq price estimation |
 | Thushar Reddy Vemula | Speechmatics real-time speech-to-text integration |
-| Vaibhav Abhiramacheri | LLM-based intent extraction (Groq NLU) |
+| Varshini Akula | UI/UX, Auth, Supabase integration, budget-aware provider, deployment |
 
 ---
 
