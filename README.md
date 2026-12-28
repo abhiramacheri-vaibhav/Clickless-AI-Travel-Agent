@@ -2,8 +2,6 @@
 
 An end-to-end AI travel planning agent that converts a single natural-language utterance (text or voice) into a complete, budget-aware trip brief - flights, hotels, day-by-day itinerary, live weather, cultural tips, packing list, and budget breakdown - all in seconds.
 
-**Live demo:** [clickless-ai.vercel.app/](https://clickless-ai.vercel.app/)
-
 ---
 
 ## Team
